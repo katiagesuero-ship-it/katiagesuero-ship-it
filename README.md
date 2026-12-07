@@ -20,7 +20,7 @@
 
 # Hi, I’m Katia Gesuero
 
-**I’m learning to code while building Vicinora, the app I wish I had to help me care for my mum.**
+**I’m learning to code while building FacilITy, a virtual company where AI employees do the work and I make the decisions.**
 
 ## How I got here
 
@@ -28,7 +28,9 @@ I spent years running beauty salons, managing teams and working with clients. Wh
 
 ## What I’m building
 
-In my family, a simple question like “Who’s taking Mum to her appointment?” can send us scrolling through a group chat for the answer. That’s where the idea for **Vicinora** came from. I want anyone caring for a family member to be able to open the app and see at a glance what needs doing today, who’s taking care of it and what’s already done.
+**FacilITy** is a company that runs on my own computer. In a 3D campus, 16 AI employees, each with a role, a desk and a personality, take on projects, meet with me and hand in their work. Every delivery comes with a short video that explains it, so I can approve it or ask for changes with one tap. Nothing becomes official without my decision, and client data never leaves the computer.
+
+Running a salon taught me how a good team works: clear roles, short meetings and one person who decides. FacilITy brings that into software.
 
 ## What I’m learning
 
