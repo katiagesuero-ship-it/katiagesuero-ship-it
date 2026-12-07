@@ -1,3 +1,23 @@
+<p align="center">
+  <a href="https://katiagesuero-ship-it.github.io"><img src="https://katiagesuero-ship-it.github.io/wordmark.svg" alt="FacilITy — La tecnologia che semplifica la vita." width="460"></a>
+</p>
+
+<p align="center">
+  <b>My latest project: FacilITy</b>, a virtual company in a 3D campus.<br>
+  16 AI employees work on the projects; I’m the Boss and I decide with one tap.
+</p>
+
+<p align="center">
+  <a href="https://katiagesuero-ship-it.github.io"><img src="https://katiagesuero-ship-it.github.io/docs/campus.jpg" alt="The FacilITy 3D campus" width="760"></a>
+</p>
+
+<p align="center">
+  <a href="https://katiagesuero-ship-it.github.io"><b>▶ Visit the demo</b></a> (in Italian, nothing to install) ·
+  <a href="https://github.com/katiagesuero-ship-it/katiagesuero-ship-it.github.io#readme">About FacilITy</a>
+</p>
+
+---
+
 # Hi, I’m Katia Gesuero
 
 **I’m learning to code while building Vicinora, the app I wish I had to help me care for my mum.**
