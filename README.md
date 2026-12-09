@@ -32,6 +32,14 @@ I spent years running beauty salons, managing teams and working with clients. Wh
 
 Running a salon taught me how a good team works: clear roles, short meetings and one person who decides. FacilITy brings that into software.
 
+## The animated Python book
+
+<a href="https://katiagesuero-ship-it.github.io/animated-python-book/"><img src="https://katiagesuero-ship-it.github.io/animated-python-book/media/anteprima-libro.png" alt="The animated Python book: a cartoon, a teacher and an exercise" width="760"></a>
+
+A cartoon explains each topic, then you write real Python right in the page. The book notices where you struggle: it explains again in a different way, replays the right part of the cartoon and gives you an easier exercise. An animated teacher answers your questions and never makes up an answer.
+
+**[▶ Try chapter 1](https://katiagesuero-ship-it.github.io/animated-python-book/)** (in Italian, nothing to install) · [About the book](https://github.com/katiagesuero-ship-it/animated-python-book#readme)
+
 ## What I’m learning
 
 I’m studying data analysis with **Excel, Python and SQL**. After years of looking at the numbers behind my salon, I want to understand how those numbers come together. I build dashboards in Excel, practise working with data in Python and use SQL to learn how to ask better questions of a database.
